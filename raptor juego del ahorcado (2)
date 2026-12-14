@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "tabs": [
+    {
+      "id": "main",
+      "name": "main",
+      "type": "main"
+    }
+  ],
+  "selectedTabId": "main",
+  "docsByTab": {
+    "main": {
+      "nodes": {
+        "start": {
+          "id": "start",
+          "type": "Oval",
+          "text": "start",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "output_1796753277479",
+          "selected": false,
+          "running": false
+        },
+        "assign1": {
+          "id": "assign1",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[1]:=\"ECUADOR\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753226353",
+          "selected": false,
+          "running": false
+        },
+        "end": {
+          "id": "end",
+          "type": "Oval",
+          "text": "end",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753226353": {
+          "id": "assign_1796753226353",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[2]:=\"GUAYAQUIL\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753230320",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753230320": {
+          "id": "assign_1796753230320",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[3]:=\"QUITO\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753234398",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753234398": {
+          "id": "assign_1796753234398",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[4]:=\"ZARUMA\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753238080",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753238080": {
+          "id": "assign_1796753238080",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[6]:=\"COMPUTADORA\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753241757",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753241757": {
+          "id": "assign_1796753241757",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[7]:=\"DESARROLLO\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753245502",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753245502": {
+          "id": "assign_1796753245502",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[8]:=\"GITHUB\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753250195",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753250195": {
+          "id": "assign_1796753250195",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[9]:=\"INTERNET\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753253762",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753253762": {
+          "id": "assign_1796753253762",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabras[10]:=\"PYTHON\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753257613",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753257613": {
+          "id": "assign_1796753257613",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "indice:=floor(random * 10) + 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753883671",
+          "selected": false,
+          "running": false
+        },
+        "output_1796753277479": {
+          "id": "output_1796753277479",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡BIENVENIDO AL JUEGO DEL AHORCADO!\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign1",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753883671": {
+          "id": "assign_1796753883671",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "palabra_secreta:=palabras[indice]",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796753941456",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796753941456": {
+          "id": "assign_1796753941456",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "intentos:=1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796754021724",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796754021724": {
+          "id": "assign_1796754021724",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "letras_usadas:=-\"\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796754028579",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796754028579": {
+          "id": "assign_1796754028579",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "ganado:=- false",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "loop_1796754184244",
+          "selected": false,
+          "running": false
+        },
+        "loop_1796754184244": {
+          "id": "loop_1796754184244",
+          "type": "Diamond",
+          "kind": "Loop",
+          "text": "intentos = 0 or ganada = true",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "select_1796759891432",
+          "beforeId": null,
+          "afterId": "output_1796754292521",
+          "selected": false,
+          "running": false
+        },
+        "output_1796754292521": {
+          "id": "output_1796754292521",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"Intentos: \" + intentos + \" | Usadas: \" +  letras_usadas",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "input_1796757976917",
+          "selected": false,
+          "running": false
+        },
+        "output_1796756321204": {
+          "id": "output_1796756321204",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡Bien! La letra está  en la palabra.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assignment_1796756404775": {
+          "id": "assignment_1796756404775",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "intentos:=intentos - 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "output_1796756449136",
+          "selected": false,
+          "running": false
+        },
+        "output_1796756449136": {
+          "id": "output_1796756449136",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"Oh no... esa letra no está.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assignment_1796757049466": {
+          "id": "assignment_1796757049466",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "encontrada:=true",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assignment_1796757090311": {
+          "id": "assignment_1796757090311",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "i:=i + 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "output_1796757232716": {
+          "id": "output_1796757232716",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡Bien! La letra está en la palabra.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "input_1796757976917": {
+          "id": "input_1796757976917",
+          "type": "Parallelogram",
+          "ioKind": "Input",
+          "text": "letra",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796758026658",
+          "selected": false,
+          "prompt": "\"Ingresa una letra:\"",
+          "running": false
+        },
+        "assign_1796758026658": {
+          "id": "assign_1796758026658",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "letras_usadas:=letras_usadas + letra",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796758079198",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796758079198": {
+          "id": "assign_1796758079198",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "encontrada:=false",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796758129694",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796758129694": {
+          "id": "assign_1796758129694",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "i:=1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "loop_1796758156292",
+          "selected": false,
+          "running": false
+        },
+        "loop_1796758156292": {
+          "id": "loop_1796758156292",
+          "type": "Diamond",
+          "kind": "Loop",
+          "text": "i> Length_Of(palabra_secreta) -0",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "beforeId": null,
+          "afterId": "selection_1796758340870",
+          "selected": false,
+          "running": false
+        },
+        "selection_1796758340870": {
+          "id": "selection_1796758340870",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "palabra_secreta[i] = letra",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796758424725",
+          "yesId": "assignment_1796758387889",
+          "noId": null,
+          "selected": false,
+          "running": false
+        },
+        "assignment_1796758387889": {
+          "id": "assignment_1796758387889",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "encontrada:=true",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assign_1796758424725": {
+          "id": "assign_1796758424725",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "i:=i + 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "select_1796758698870",
+          "selected": false,
+          "running": false
+        },
+        "assignment_1796758671630": {
+          "id": "assignment_1796758671630",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "select_1796758698870": {
+          "id": "select_1796758698870",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "encontrada = true",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "select_1796758971097",
+          "yesId": "output_1796758765695",
+          "noId": "assignment_1796758718872",
+          "selected": false,
+          "running": false
+        },
+        "assignment_1796758718872": {
+          "id": "assignment_1796758718872",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "intentos:=intentos -1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "output_1796758909500",
+          "selected": false,
+          "running": false
+        },
+        "output_1796758765695": {
+          "id": "output_1796758765695",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡Bien! La letra está en la palabra.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1796758849705",
+          "selected": false,
+          "running": false
+        },
+        "assign_1796758849705": {
+          "id": "assign_1796758849705",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "aciertos:=0",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "output_1796758909500": {
+          "id": "output_1796758909500",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"Oh no... esa letra no está.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "select_1796758971097": {
+          "id": "select_1796758971097",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "aciertos = Length_Of(palabra_secreta) -0",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "yesId": "assignment_1796759043777",
+          "noId": null,
+          "selected": true,
+          "running": false
+        },
+        "assignment_1796759043777": {
+          "id": "assignment_1796759043777",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "ganado:=true",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": true,
+          "running": false
+        },
+        "output_1796759559230": {
+          "id": "output_1796759559230",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡¡FELICIDADES!! Ganastes. La palabra era: \" + palabra_secreta",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "output_1796759676836": {
+          "id": "output_1796759676836",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡Perdiste! Te quedastes sin intentos. La palabra era: \" + palabra_secreta",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "select_1796759891432": {
+          "id": "select_1796759891432",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "ganado = true",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "end",
+          "yesId": "output_1796759912364",
+          "noId": "output_1796759920151",
+          "selected": false,
+          "running": false
+        },
+        "output_1796759912364": {
+          "id": "output_1796759912364",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡¡FELICIDADES!! Ganastes. La palabra era: \" + palabra_secreta",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "output_1796759920151": {
+          "id": "output_1796759920151",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"¡Perdistes! Te quedastes sin intentos. La palabra era: \" + palabra_secreta",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        }
+      },
+      "startId": "start",
+      "endId": "end"
+    }
+  }
+}
